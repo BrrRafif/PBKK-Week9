@@ -1,0 +1,166 @@
+:root {
+    --hutan:        #1F4D3A;   
+    --hutan-muda:   #2F6B52;   
+    --lumut:        #A8C5A0; 
+    --tanah:        #8B5E34;  
+    --api:          #E07A3F;   
+    --kabut:        #F4F1EA;   
+    --teks:         #2B2B2B;
+    --teks-redup:   #6B6B6B;
+    --garis:        #E3DED2;
+    --bahaya:       #B3261E;
+}
+
+body {
+    background: var(--kabut);
+    color: var(--teks);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.pr-navbar {
+    background: var(--hutan);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.pr-navbar .navbar-brand,
+.pr-navbar .nav-link {
+    color: #fff;
+}
+.pr-navbar .nav-link:hover,
+.pr-navbar .nav-link.active {
+    color: var(--lumut);
+}
+.pr-navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.btn-pr {
+    background: var(--hutan-muda);
+    border-color: var(--hutan-muda);
+    color: #fff;
+}
+.btn-pr:hover {
+    background: var(--hutan);
+    border-color: var(--hutan);
+    color: #fff;
+}
+
+.pr-hero {
+    background: linear-gradient(135deg, var(--hutan) 0%, var(--hutan-muda) 60%, var(--tanah) 100%);
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+    color: #fff;
+    padding: 3rem 2rem;
+    margin-bottom: 2rem;
+}
+.pr-hero h1 {
+    font-weight: 700;
+}
+.pr-hero .lead {
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.kartu-alat .foto,
+.kartu-alat .foto-kosong {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    background: var(--lumut);
+}
+.foto-detail {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    background: var(--lumut);
+}
+
+.badge-kategori {
+    background: var(--lumut);
+    color: var(--hutan);
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.stok-ada    { color: var(--hutan-muda); font-weight: 600; }
+.stok-habis  { color: var(--bahaya); font-weight: 600; }
+
+.pr-footer {
+    color: var(--teks-redup);
+    border-top: 1px solid var(--garis);
+}
+
+.table thead th {
+    background: var(--kabut);
+    color: var(--hutan);
+    border-bottom: 2px solid var(--garis);
+}
+
+.kotak-login {
+    max-width: 420px;
+    margin: 2rem auto;
+    background: #fff;
+    border: 1px solid var(--garis);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+
+.bg-gradient-primary {
+    background-color: var(--hutan);
+    background-image: linear-gradient(180deg, var(--hutan-muda) 10%, var(--hutan) 100%);
+}
+
+body.pr-admin .bg-primary { background-color: var(--hutan-muda) !important; }
+
+body.pr-admin .text-primary { color: var(--hutan-muda) !important; }
+
+body.pr-admin .border-left-primary { border-left: .25rem solid var(--hutan-muda) !important; }
+
+body.pr-admin .badge-primary { background-color: var(--hutan-muda); }
+
+body.pr-admin a:not(.btn):not(.dropdown-item) { color: var(--hutan-muda); }
+
+body.pr-admin a:not(.btn):not(.dropdown-item):hover { color: var(--hutan); }
+
+body.pr-admin .btn-primary {
+    background-color: var(--hutan-muda);
+    border-color: var(--hutan-muda);
+}
+
+body.pr-admin .btn-primary:hover,
+body.pr-admin .btn-primary:focus,
+body.pr-admin .btn-primary:not(:disabled):not(.disabled):active {
+    background-color: var(--hutan);
+    border-color: var(--hutan);
+}
+
+body.pr-admin .btn-outline-primary {
+    color: var(--hutan-muda);
+    border-color: var(--hutan-muda);
+}
+
+body.pr-admin .btn-outline-primary:hover {
+    background-color: var(--hutan-muda);
+    border-color: var(--hutan-muda);
+    color: #fff;
+}
+
+body.pr-admin .form-control:focus {
+    border-color: var(--lumut);
+    box-shadow: 0 0 0 .2rem rgba(47, 107, 82, .2);
+}
+
+body.pr-admin .page-item.active .page-link {
+    background-color: var(--hutan-muda);
+    border-color: var(--hutan-muda);
+}
+
+body.pr-admin .page-link { color: var(--hutan-muda); }
+
+#content-wrapper { background-color: var(--kabut); }
+

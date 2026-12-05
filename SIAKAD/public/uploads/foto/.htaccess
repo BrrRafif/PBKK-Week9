@@ -1,0 +1,5 @@
+# Folder ini hanya untuk gambar: file PHP tidak boleh dijalankan
+<FilesMatch "\.(php|phtml|php\d|phar)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

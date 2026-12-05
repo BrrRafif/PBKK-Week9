@@ -1,0 +1,6 @@
+# Upload tidak boleh dijalankan sebagai PHP, dan folder tidak boleh di-listing.
+Options -Indexes
+
+<FilesMatch "\.(php|phtml|php3|php4|php5|phar)$">
+    Require all denied
+</FilesMatch>
